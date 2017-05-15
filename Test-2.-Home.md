@@ -1,1 +1,3 @@
-Welcome to the Test2 wiki! [Jump to Test1 Wiki](/3Gamma/Test1/wiki)
+Welcome to the Test2 wiki! [Jump to Test1 Wiki](/3Gamma/Test1/wiki/Test-1.-Home)
+
+
